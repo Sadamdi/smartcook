@@ -11,9 +11,12 @@ Release rules and the auto-update contract. Read this before shipping any APK.
 | `smartcook-frontend` | Flutter app (Android). Public: `ChillGuyAdit/smartcook-frontend` |
 | `smartcook-backend` | Node/Express API + release manifest. Runs on the VPS under PM2 as `smartcook-backend` |
 
-VPS: `root@192.154.111.198 -p 22232`. There is **no working OpenSSH on this
-machine** — use the Paramiko helpers in `%LOCALAPPDATA%\Temp\sc-ssh\`
-(`sc_ssh.py` for commands, `sc_put.py` to upload). Do not try plain `ssh`.
+VPS: `root@38.58.176.185 -p 22232` (IP changes when the host moves; update
+`tools/sc-ssh/creds.json`). There is **no working OpenSSH on this machine** —
+use the Paramiko helpers in `tools/sc-ssh/` (`sc_ssh.py <script-file>` for
+commands, `sc_put.py <local> <remote>` for atomic uploads). The login lives in
+`tools/sc-ssh/creds.json`, which is gitignored; never commit it or paste it
+into chat. Do not try plain `ssh`.
 
 Public API: `https://api.himatif-encoder.com` (Cloudflare named tunnel, permanent).
 

@@ -198,3 +198,7 @@ migrate_working_dir/
 signing/
 *.jks
 *.keystore
+
+# VPS credentials for tools/sc-ssh (never commit)
+tools/sc-ssh/creds.json
+**/__pycache__/

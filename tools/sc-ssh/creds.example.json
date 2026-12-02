@@ -1,0 +1,7 @@
+{
+  "host": "VPS_IP",
+  "port": 22232,
+  "user": "root",
+  "password": "",
+  "key": ""
+}
